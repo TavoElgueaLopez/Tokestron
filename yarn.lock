@@ -6151,25 +6151,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-xml-parser@npm:^4.4.1":
+"fast-xml-parser@https://patch.socket.dev/patch/npm/fast-xml-parser/4.5.3/7108dc8b-7850-42cd-9e38-c5429b7b1ee3/ced4f322-c2de-44de-aa94-8be75130a3f0/fast-xml-parser-4.5.3.tgz":
   version: 4.5.3
-  resolution: "fast-xml-parser@npm:4.5.3"
+  resolution: "fast-xml-parser@https://patch.socket.dev/patch/npm/fast-xml-parser/4.5.3/7108dc8b-7850-42cd-9e38-c5429b7b1ee3/ced4f322-c2de-44de-aa94-8be75130a3f0/fast-xml-parser-4.5.3.tgz"
   dependencies:
     strnum: "npm:^1.1.1"
   bin:
-    fxparser: src/cli/cli.js
-  checksum: 10c0/bf9ccadacfadc95f6e3f0e7882a380a7f219cf0a6f96575149f02cb62bf44c3b7f0daee75b8ff3847bcfd7fbcb201e402c71045936c265cf6d94b141ec4e9327
+    fxparser: ./src/cli/cli.js
+  checksum: 10c0/2147704f2c3a6bb9a460c2cb4ad3703d3a214d519823569335967fa86a11da2d932f761bcf383761302e6e7bf25ca14947d31156fe13f39d67f8ba72c1045740
   languageName: node
   linkType: hard
 
-"fast-xml-parser@npm:^5.0.7":
+"fast-xml-parser@https://patch.socket.dev/patch/npm/fast-xml-parser/5.2.5/01f6b098-ffd4-4681-919e-6d0500d9e8a4/66ab43a3-7f62-4fcb-bd27-330b23591c44/fast-xml-parser-5.2.5.tgz":
   version: 5.2.5
-  resolution: "fast-xml-parser@npm:5.2.5"
+  resolution: "fast-xml-parser@https://patch.socket.dev/patch/npm/fast-xml-parser/5.2.5/01f6b098-ffd4-4681-919e-6d0500d9e8a4/66ab43a3-7f62-4fcb-bd27-330b23591c44/fast-xml-parser-5.2.5.tgz"
   dependencies:
     strnum: "npm:^2.1.0"
   bin:
-    fxparser: src/cli/cli.js
-  checksum: 10c0/d1057d2e790c327ccfc42b872b91786a4912a152d44f9507bf053f800102dfb07ece3da0a86b33ff6a0caa5a5cad86da3326744f6ae5efb0c6c571d754fe48cd
+    fxparser: ./src/cli/cli.js
+  checksum: 10c0/b64ed0d06054cb30ec5c79309cfa41b58d6391091fc168eb25cf8861cda2eaa901a3a82edd0d0f08062bd9ba7852963a2d0bf00dde86722f3313013ee46483fa
   languageName: node
   linkType: hard
 
@@ -13583,6 +13583,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"tar@https://patch.socket.dev/patch/npm/tar/7.5.1/6128f2f3-9f00-4398-9745-668e3554f447/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz":
+  version: 7.5.1
+  resolution: "tar@https://patch.socket.dev/patch/npm/tar/7.5.1/6128f2f3-9f00-4398-9745-668e3554f447/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz"
+  dependencies:
+    "@isaacs/fs-minipass": "npm:^4.0.0"
+    chownr: "npm:^3.0.0"
+    minipass: "npm:^7.1.2"
+    minizlib: "npm:^3.1.0"
+    yallist: "npm:^5.0.0"
+  checksum: 10c0/fdbc2c14f45bbe3e851f79a21f18b35528caac2decbe81d44079b06c97e280939da60637a0fe2f09291304f6e8a4283e1b1c7219e5c99a981890eb2658516695
+  languageName: node
+  linkType: hard
+
 "tar@npm:^6.1.11":
   version: 6.2.1
   resolution: "tar@npm:6.2.1"
@@ -13594,19 +13607,6 @@ __metadata:
     mkdirp: "npm:^1.0.3"
     yallist: "npm:^4.0.0"
   checksum: 10c0/a5eca3eb50bc11552d453488344e6507156b9193efd7635e98e867fab275d527af53d8866e2370cd09dfe74378a18111622ace35af6a608e5223a7d27fe99537
-  languageName: node
-  linkType: hard
-
-"tar@npm:^7.4.3":
-  version: 7.5.1
-  resolution: "tar@npm:7.5.1"
-  dependencies:
-    "@isaacs/fs-minipass": "npm:^4.0.0"
-    chownr: "npm:^3.0.0"
-    minipass: "npm:^7.1.2"
-    minizlib: "npm:^3.1.0"
-    yallist: "npm:^5.0.0"
-  checksum: 10c0/0dad0596a61586180981133b20c32cfd93c5863c5b7140d646714e6ea8ec84583b879e5dc3928a4d683be6e6109ad7ea3de1cf71986d5194f81b3a016c8858c9
   languageName: node
   linkType: hard
 
